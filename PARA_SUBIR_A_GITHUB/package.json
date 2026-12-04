@@ -1,0 +1,23 @@
+{
+  "name": "barcelona-sc-clm",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Ciclo de Vida de Contratos (CLM) de Barcelona Sporting Club",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "barcelona-sc",
+    "clm",
+    "legal",
+    "contracts",
+    "fef",
+    "ligapro"
+  ],
+  "author": "Departamento Legal - Barcelona Sporting Club",
+  "license": "ISC"
+}
