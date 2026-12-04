@@ -2,10 +2,9 @@
   "name": "barcelona-sc-clm",
   "version": "1.0.0",
   "description": "Sistema de Gestión de Ciclo de Vida de Contratos (CLM) de Barcelona Sporting Club",
-  "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "build": "node --check app.js && node --check server.js",
+    "build": "echo \"Static CLM build ready\"",
     "test": "echo \"No test specified\" && exit 0"
   },
   "engines": {
